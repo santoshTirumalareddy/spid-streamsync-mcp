@@ -1,0 +1,1 @@
+# spid-streamsync-mcp
